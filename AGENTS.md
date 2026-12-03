@@ -94,3 +94,7 @@ Use exact versions: no `^` or `~`. Add with `bun add pkg@x.y.z`, upgrade with
 Access tokens persist in versioned localStorage keys by design; the tradeoff and
 its production path are documented in [DESIGN.md](DESIGN.md). Never suppress
 React Doctor findings globally; add only scoped entries to `doctor.config.json`.
+
+## Commit hooks
+
+Run once per clone: `git config core.hooksPath scripts/hooks` (blocks bad commit subjects; tests: `python3 scripts/test_commit_subject_check.py`).
